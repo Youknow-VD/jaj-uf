@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JAJ Plans - Vente de Plans de Construction Maison</title>
+  <meta name="description" content="Achetez des plans de construction de maison professionnels. Plans modernes, traditionnels et de luxe pour votre projet de construction.">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <i class="fas fa-drafting-compass"></i> JAJ<span>Plans</span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+        <li><a href="#catalogue" class="nav-link">Catalogue</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#temoignages" class="nav-link">Avis</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Panier">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="accueil" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Construisez la Maison de vos R&ecirc;ves</h1>
+      <p>Des plans de construction professionnels, pr&ecirc;ts &agrave; l'emploi. Du studio &agrave; la villa de luxe, trouvez le plan parfait pour votre projet.</p>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number">150+</span>
+          <span class="stat-label">Plans disponibles</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">500+</span>
+          <span class="stat-label">Clients satisfaits</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">10</span>
+          <span class="stat-label">Ans d'exp&eacute;rience</span>
+        </div>
+      </div>
+      <div class="hero-buttons">
+        <a href="#catalogue" class="btn btn-primary"><i class="fas fa-th-large"></i> Voir le catalogue</a>
+        <a href="#contact" class="btn btn-outline"><i class="fas fa-phone"></i> Nous contacter</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="categories">
+    <div class="container">
+      <div class="categories-grid">
+        <div class="category-card" data-category="moderne">
+          <i class="fas fa-city"></i>
+          <h3>Moderne</h3>
+          <p>Lignes &eacute;pur&eacute;es et design contemporain</p>
+        </div>
+        <div class="category-card" data-category="traditionnel">
+          <i class="fas fa-home"></i>
+          <h3>Traditionnel</h3>
+          <p>Charme classique et confort familial</p>
+        </div>
+        <div class="category-card" data-category="luxe">
+          <i class="fas fa-gem"></i>
+          <h3>Luxe</h3>
+          <p>Prestige et finitions haut de gamme</p>
+        </div>
+        <div class="category-card" data-category="economique">
+          <i class="fas fa-wallet"></i>
+          <h3>&Eacute;conomique</h3>
+          <p>Budget ma&icirc;tris&eacute;, qualit&eacute; assur&eacute;e</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalogue -->
+  <section id="catalogue" class="catalogue">
+    <div class="container">
+      <h2 class="section-title"><i class="fas fa-compass-drafting"></i> Notre Catalogue</h2>
+      <p class="section-subtitle">Parcourez nos plans de construction et trouvez celui qui correspond &agrave; votre vision</p>
+
+      <!-- Filters -->
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Tous</button>
+        <button class="filter-btn" data-filter="moderne">Moderne</button>
+        <button class="filter-btn" data-filter="traditionnel">Traditionnel</button>
+        <button class="filter-btn" data-filter="luxe">Luxe</button>
+        <button class="filter-btn" data-filter="economique">&Eacute;conomique</button>
+      </div>
+
+      <!-- Plans Grid -->
+      <div class="plans-grid" id="plansGrid">
+
+        <!-- Plan 1 -->
+        <div class="plan-card" data-category="moderne">
+          <div class="plan-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+            <span class="plan-badge">Populaire</span>
+            <div class="plan-icon"><i class="fas fa-building"></i></div>
+          </div>
+          <div class="plan-info">
+            <h3>Villa Moderna</h3>
+            <p class="plan-desc">Maison moderne 3 chambres avec toit plat, grandes baies vitr&eacute;es et terrasse.</p>
+            <div class="plan-details">
+              <span><i class="fas fa-bed"></i> 3 Chambres</span>
+              <span><i class="fas fa-bath"></i> 2 SdB</span>
+              <span><i class="fas fa-ruler-combined"></i> 150 m&sup2;</span>
+            </div>
+            <div class="plan-footer">
+              <span class="plan-price">450 000 FCFA</span>
+              <button class="btn btn-add" onclick="addToCart('Villa Moderna', 450000)">
+                <i class="fas fa-cart-plus"></i> Ajouter
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Plan 2 -->
+        <div class="plan-card" data-category="traditionnel">
+          <div class="plan-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+            <div class="plan-icon"><i class="fas fa-house-chimney"></i></div>
+          </div>
+          <div class="plan-info">
+            <h3>Maison Sahel</h3>
+            <p class="plan-desc">Plan traditionnel 4 chambres, cour int&eacute;rieure et salon spacieux.</p>
+            <div class="plan-details">
+              <span><i class="fas fa-bed"></i> 4 Chambres</span>
+              <span><i class="fas fa-bath"></i> 3 SdB</span>
+              <span><i class="fas fa-ruler-combined"></i> 200 m&sup2;</span>
+            </div>
+            <div class="plan-footer">
+              <span class="plan-price">350 000 FCFA</span>
+              <button class="btn btn-add" onclick="addToCart('Maison Sahel', 350000)">
+                <i class="fas fa-cart-plus"></i> Ajouter
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Plan 3 -->
+        <div class="plan-card" data-category="luxe">
+          <div class="plan-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+            <span class="plan-badge badge-luxe">Premium</span>
+            <div class="plan-icon"><i class="fas fa-landmark"></i></div>
+          </div>
+          <div class="plan-info">
+            <h3>Villa Prestige</h3>
+            <p class="plan-desc">Villa de luxe 5 chambres, piscine, garage double et jardin paysager.</p>
+            <div class="plan-details">
+              <span><i class="fas fa-bed"></i> 5 Chambres</span>
+              <span><i class="fas fa-bath"></i> 4 SdB</span>
+              <span><i class="fas fa-ruler-combined"></i> 350 m&sup2;</span>
+            </div>
+            <div class="plan-footer">
+              <span class="plan-price">850 000 FCFA</span>
+              <button class="btn btn-add" onclick="addToCart('Villa Prestige', 850000)">
+                <i class="fas fa-cart-plus"></i> Ajouter
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Plan 4 -->
+        <div class="plan-card" data-category="economique">
+          <div class="plan-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+            <span class="plan-badge badge-eco">Bon prix</span>
+            <div class="plan-icon"><i class="fas fa-house"></i></div>
+          </div>
+          <div class="plan-info">
+            <h3>Studio Compact</h3>
+            <p class="plan-desc">Studio fonctionnel 2 chambres, id&eacute;al pour premier investissement.</p>
+            <div class="plan-details">
+              <span><i class="fas fa-bed"></i> 2 Chambres</span>
+              <span><i class="fas fa-bath"></i> 1 SdB</span>
+              <span><i class="fas fa-ruler-combined"></i> 80 m&sup2;</span>
+            </div>
+            <div class="plan-footer">
+              <span class="plan-price">150 000 FCFA</span>
+              <button class="btn btn-add" onclick="addToCart('Studio Compact', 150000)">
+                <i class="fas fa-cart-plus"></i> Ajouter
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Plan 5 -->
+        <div class="plan-card" data-category="moderne">
+          <div class="plan-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+            <div class="plan-icon"><i class="fas fa-solar-panel"></i></div>
+          </div>
+          <div class="plan-info">
+            <h3>Eco Maison</h3>
+            <p class="plan-desc">Maison &eacute;cologique 3 chambres, panneaux solaires et r&eacute;cup&eacute;ration d'eau.</p>
+            <div class="plan-details">
+              <span><i class="fas fa-bed"></i> 3 Chambres</span>
+              <span><i class="fas fa-bath"></i> 2 SdB</span>
+              <span><i class="fas fa-ruler-combined"></i> 130 m&sup2;</span>
+            </div>
+            <div class="plan-footer">
+              <span class="plan-price">500 000 FCFA</span>
+              <button class="btn btn-add" onclick="addToCart('Eco Maison', 500000)">
+                <i class="fas fa-cart-plus"></i> Ajouter
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Plan 6 -->
+        <div class="plan-card" data-category="traditionnel">
+          <div class="plan-image" style="background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);">
+            <div class="plan-icon"><i class="fas fa-house-chimney-window"></i></div>
+          </div>
+          <div class="plan-info">
+            <h3>Maison Familiale</h3>
+            <p class="plan-desc">Grande maison familiale 5 chambres, v&eacute;randa et cuisine ouverte.</p>
+            <div class="plan-details">
+              <span><i class="fas fa-bed"></i> 5 Chambres</span>
+              <span><i class="fas fa-bath"></i> 3 SdB</span>
+              <span><i class="fas fa-ruler-combined"></i> 250 m&sup2;</span>
+            </div>
+            <div class="plan-footer">
+              <span class="plan-price">550 000 FCFA</span>
+              <button class="btn btn-add" onclick="addToCart('Maison Familiale', 550000)">
+                <i class="fas fa-cart-plus"></i> Ajouter
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Plan 7 -->
+        <div class="plan-card" data-category="luxe">
+          <div class="plan-image" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">
+            <span class="plan-badge badge-luxe">Premium</span>
+            <div class="plan-icon"><i class="fas fa-chess-rook"></i></div>
+          </div>
+          <div class="plan-info">
+            <h3>Duplex Royal</h3>
+            <p class="plan-desc">Duplex haut de gamme R+1, rooftop, suite parentale et dressing.</p>
+            <div class="plan-details">
+              <span><i class="fas fa-bed"></i> 4 Chambres</span>
+              <span><i class="fas fa-bath"></i> 3 SdB</span>
+              <span><i class="fas fa-ruler-combined"></i> 280 m&sup2;</span>
+            </div>
+            <div class="plan-footer">
+              <span class="plan-price">750 000 FCFA</span>
+              <button class="btn btn-add" onclick="addToCart('Duplex Royal', 750000)">
+                <i class="fas fa-cart-plus"></i> Ajouter
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Plan 8 -->
+        <div class="plan-card" data-category="economique">
+          <div class="plan-image" style="background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);">
+            <span class="plan-badge badge-eco">Bon prix</span>
+            <div class="plan-icon"><i class="fas fa-house-flag"></i></div>
+          </div>
+          <div class="plan-info">
+            <h3>Maison Starter</h3>
+            <p class="plan-desc">Maison compacte 3 chambres, parfaite pour jeunes couples.</p>
+            <div class="plan-details">
+              <span><i class="fas fa-bed"></i> 3 Chambres</span>
+              <span><i class="fas fa-bath"></i> 2 SdB</span>
+              <span><i class="fas fa-ruler-combined"></i> 100 m&sup2;</span>
+            </div>
+            <div class="plan-footer">
+              <span class="plan-price">200 000 FCFA</span>
+              <button class="btn btn-add" onclick="addToCart('Maison Starter', 200000)">
+                <i class="fas fa-cart-plus"></i> Ajouter
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="services">
+    <div class="container">
+      <h2 class="section-title"><i class="fas fa-cogs"></i> Nos Services</h2>
+      <p class="section-subtitle">Un accompagnement complet pour votre projet de construction</p>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-pencil-ruler"></i></div>
+          <h3>Plans sur mesure</h3>
+          <p>Conception personnalis&eacute;e selon vos besoins, votre terrain et votre budget.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-file-pdf"></i></div>
+          <h3>Dossier complet</h3>
+          <p>Plans architecturaux, coupes, fa&ccedil;ades et d&eacute;tails techniques inclus.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-calculator"></i></div>
+          <h3>Devis estimatif</h3>
+          <p>Estimation d&eacute;taill&eacute;e du co&ucirc;t de construction de votre maison.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-headset"></i></div>
+          <h3>Suivi technique</h3>
+          <p>Assistance et conseils pendant toute la dur&eacute;e de votre chantier.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="how-it-works">
+    <div class="container">
+      <h2 class="section-title"><i class="fas fa-route"></i> Comment &ccedil;a marche ?</h2>
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3>Choisissez</h3>
+          <p>Parcourez notre catalogue et s&eacute;lectionnez le plan qui vous convient.</p>
+        </div>
+        <div class="step-arrow"><i class="fas fa-arrow-right"></i></div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3>Commandez</h3>
+          <p>Ajoutez au panier et validez votre commande en ligne.</p>
+        </div>
+        <div class="step-arrow"><i class="fas fa-arrow-right"></i></div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3>Recevez</h3>
+          <p>T&eacute;l&eacute;chargez vos plans au format PDF sous 24h.</p>
+        </div>
+        <div class="step-arrow"><i class="fas fa-arrow-right"></i></div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <h3>Construisez</h3>
+          <p>Lancez votre chantier avec des plans professionnels.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="temoignages" class="testimonials">
+    <div class="container">
+      <h2 class="section-title"><i class="fas fa-star"></i> Avis Clients</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>"Plans tr&egrave;s d&eacute;taill&eacute;s et professionnels. Mon ma&ccedil;on n'a eu aucun probl&egrave;me &agrave; suivre les instructions. Maison termin&eacute;e en 6 mois !"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar"><i class="fas fa-user"></i></div>
+            <div>
+              <strong>Moussa Diallo</strong>
+              <span>Dakar, S&eacute;n&eacute;gal</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p>"Excellent rapport qualit&eacute;-prix. Le service client est r&eacute;actif et les modifications ont &eacute;t&eacute; faites rapidement."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar"><i class="fas fa-user"></i></div>
+            <div>
+              <strong>Aminata Sow</strong>
+              <span>Thi&egrave;s, S&eacute;n&eacute;gal</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+          </div>
+          <p>"J'ai achet&eacute; le plan Villa Prestige, les d&eacute;tails sont incroyables. Je recommande vivement pour tout projet de construction."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar"><i class="fas fa-user"></i></div>
+            <div>
+              <strong>Ibrahima Ndiaye</strong>
+              <span>Saint-Louis, S&eacute;n&eacute;gal</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title"><i class="fas fa-envelope"></i> Contactez-nous</h2>
+      <p class="section-subtitle">Une question ? Un projet sur mesure ? N'h&eacute;sitez pas &agrave; nous &eacute;crire.</p>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <strong>Adresse</strong>
+              <p>Dakar, S&eacute;n&eacute;gal</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <strong>T&eacute;l&eacute;phone</strong>
+              <p>+221 77 000 00 00</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <strong>Email</strong>
+              <p>contact@jajplans.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-whatsapp"></i>
+            <div>
+              <strong>WhatsApp</strong>
+              <p>+221 77 000 00 00</p>
+            </div>
+          </div>
+          <div class="contact-socials">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" placeholder="Votre nom complet" required>
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="Votre email" required>
+          </div>
+          <div class="form-group">
+            <input type="tel" placeholder="Votre t&eacute;l&eacute;phone">
+          </div>
+          <div class="form-group">
+            <select>
+              <option value="">Type de demande</option>
+              <option value="achat">Achat de plan</option>
+              <option value="sur-mesure">Plan sur mesure</option>
+              <option value="devis">Demande de devis</option>
+              <option value="autre">Autre</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <textarea rows="5" placeholder="Votre message..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Envoyer le message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3><i class="fas fa-shopping-cart"></i> Votre Panier</h3>
+      <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Votre panier est vide</p>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none;">
+      <div class="cart-total">
+        <span>Total :</span>
+        <strong id="cartTotal">0 FCFA</strong>
+      </div>
+      <a href="https://wa.me/221770000000" target="_blank" class="btn btn-primary btn-full btn-whatsapp">
+        <i class="fab fa-whatsapp"></i> Commander via WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3><i class="fas fa-drafting-compass"></i> JAJ Plans</h3>
+          <p>Votre partenaire de confiance pour l'achat de plans de construction de maison au S&eacute;n&eacute;gal et en Afrique de l'Ouest.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Liens rapides</h4>
+          <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#catalogue">Catalogue</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Cat&eacute;gories</h4>
+          <ul>
+            <li><a href="#catalogue">Plans modernes</a></li>
+            <li><a href="#catalogue">Plans traditionnels</a></li>
+            <li><a href="#catalogue">Plans de luxe</a></li>
+            <li><a href="#catalogue">Plans &eacute;conomiques</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><i class="fas fa-phone"></i> +221 77 000 00 00</li>
+            <li><i class="fas fa-envelope"></i> contact@jajplans.com</li>
+            <li><i class="fas fa-map-marker-alt"></i> Dakar, S&eacute;n&eacute;gal</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 JAJ Plans. Tous droits r&eacute;serv&eacute;s.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
